@@ -1,5 +1,7 @@
 # CampusConnect (MERN mini project)
 
+CampusConnect is a web-based platform designed to streamline student-faculty collaboration in academic institutions. It enables faculty to post tasks and students to apply based on skills and availability, promoting structured communication, upskilling, and recognition through a centralized, gamified system.
+
 A centralized skill development & contribution tracking platform for campuses. Features: user management with roles (student/faculty/admin), task management, notifications, skill-based matchmaking, contributions/rewards, portfolios, feedback, and admin approvals.
 
 ## Stack
@@ -40,4 +42,3 @@ npm run dev
 - Faculty accounts require admin approval (via `/admin/faculty/pending` then approve).
 - Badges can be created via `POST /contributions/badges` (admin) and fetched via `GET /contributions/badges`.
 - Add your own certificate URL generation later if desired.
-
